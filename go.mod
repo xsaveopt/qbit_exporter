@@ -1,6 +1,6 @@
 module github.com/xsaveopt/qbit_exporter
 
-go 1.26.4
+go 1.26.12
 
 require (
 	github.com/pressly/goose/v3 v3.28.0
